@@ -1,5 +1,5 @@
 # 💫 About Me:
- 👨‍💻  I'm a B.Tech graduate  👋 Hi, I'm Aman Kumar Singh
+ 👨‍💻  I'm a B.Tech graduate 2026  👋 Hi, I'm Aman Kumar Singh
 
 ### 💻 Aspiring Java Full Stack Developer | Java | Spring Boot | React | MySQL
 
