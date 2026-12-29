@@ -35,7 +35,8 @@
 - Developed a Java-based banking application.
 - Implemented deposit, withdrawal, and balance enquiry.
 - Added account updates, transaction validation, and transaction statements.
-- [View My Bank Management System Project](https://github.com/MrAmanSingh/Bank Management System)
+- [View My Bank Management System Project](https://github.com/MrAmanSingh/Bank-Management-System
+)
 
 ### 🎬 React Movies Application
 **React | JavaScript | Vite | REST API**
