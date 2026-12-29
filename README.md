@@ -44,6 +44,7 @@
 - Developed a movie browsing application using React.
 - Integrated an external API to retrieve movie information.
 - Practiced reusable components and API integration.
+- [View My 🎬 React Movies Application](https://github.com/MrAmanSingh/React-Movie-Application)
 
 ### 📚 HashedBit Internship Assignments
 **HTML | CSS | JavaScript | React**
