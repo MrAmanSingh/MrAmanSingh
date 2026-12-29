@@ -96,15 +96,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-kumar-singh-a5613020a/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MrAmanSingh)
 
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=MrAmanSingh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-
-![](https://streak-stats.demolab.com/?user=MrAmanSingh&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=MrAmanSingh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
@@ -115,10 +106,6 @@
 ---
 
 Currently completed  Full-Stack development training in Bengaluru.<br> 🚀 I'm currently working on building full-stack web applications and projects.<br>🧠 I'm currently learning advanced backend concepts, databases, and modern frameworks.<br> 🤝 I'm looking for help with open-source contributions and software engineering opportunities. <br>📫 How to reach me: amankumarsingh0008@gmail.com <br>
-
-
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amankumarsingh0008@gmail.com) 
 
 # 💻 Tech Stack:
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -138,6 +125,3 @@ Currently completed  Full-Stack development training in Bengaluru.<br> 🚀 I'm 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=MrAmanSingh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=MrAmanSingh&icon=0&color=0)](https://visitcount.itsvg.in)
-
-
