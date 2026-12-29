@@ -1,11 +1,11 @@
 # 💫 About Me:
- 👨‍💻  I'm a B.Tech graduate cur# 👋 Hi, I'm Aman Kumar Singh
+ 👨‍💻  I'm a B.Tech graduate  👋 Hi, I'm Aman Kumar Singh
 
 ### 💻 Aspiring Java Full Stack Developer | Java | Spring Boot | React | MySQL
 
 ## 💫 About Me
 
-👨‍💻 B.Tech graduate in Computer Science and Engineering, currently pursuing Java Full Stack Development training in Bengaluru.
+👨‍💻 B.Tech graduate in Computer Science and Engineering, Completed Java Full Stack Development training in Bengaluru.
 
 🚀 Building practical web applications and exploring full-stack development.
 
